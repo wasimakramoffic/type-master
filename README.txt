@@ -9,6 +9,12 @@ wanted.
 The project was developed with assistance from different AI models. The app
 itself is a self-contained HTML file and does not need an AI service to run.
 
+LIVE DEMO
+
+The latest live version of TypeMaster is available at:
+
+https://type-master-english.vercel.app/
+
 
 FEATURES
 
