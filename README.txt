@@ -14,6 +14,8 @@ LIVE DEMO
 The latest live version of TypeMaster is available at:
 
 https://type-master-english.vercel.app/
+or
+https://type-master-english.netlify.app/
 
 
 FEATURES
